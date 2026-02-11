@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MERN</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Placement Tracker</h1>
+  </header>
+
+  <div class="main-box">
+
+    <div class="form-box">
+      <h2>Add Application</h2>
+
+      <form id="applicationForm">
+        <label>Company Name</label>
+        <input type="text" id="companyName" required />
+
+        <label>Role</label>
+        <input type="text" id="role" required />
+
+        <label>Stage</label>
+        <select id="stage" required>
+          <option value="">Select Stage</option>
+          <option value="Applied">Applied</option>
+          <option value="Online Assessment">Online Assessment</option>
+          <option value="Interview">Interview</option>
+          <option value="Offer">Offer</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+
+        <label>Result</label>
+        <select id="result" required>
+          <option value="">Select Result</option>
+          <option value="Pending">Pending</option>
+          <option value="Cleared">Cleared</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+
+        <label>Applied Date</label>
+        <input type="date" id="appliedDate" required />
+
+        <button type="submit">Add</button>
+      </form>
+    </div>
+
+    <div class="list-box">
+      <h2>Your Applications</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Stage</th>
+            <th>Result</th>
+            <th>Date</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="applicationsBody"></tbody>
+      </table>
+
+      <p id="noDataMessage">No applications added yet.</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
